@@ -1,4 +1,4 @@
-FROM node:lts
+FROM node:26.15.0-trixie-slim
 COPY graphserver.js .
 COPY package.json .
 COPY UScities.json .
